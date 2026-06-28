@@ -1,0 +1,19 @@
+{
+  "candidateId": "1e708abd-15f0-4f92-800a-09b738a7a115",
+  "projectId": "cd1b172d-df98-44ad-9e83-a58dd502ff43",
+  "runId": "fa19320b-7320-4271-ad05-c4a91f556b61",
+  "conversationId": "dd8ff531-e0fc-4c15-a8df-b3f3e6645132",
+  "provenance": {
+    "summary": "Detected from mqx6wyvg-README.md after a successful run.",
+    "detectedAt": 1782615338473
+  },
+  "sourceRefs": [
+    {
+      "kind": "file",
+      "value": "mqx6wyvg-README.md",
+      "label": "mqx6wyvg-README.md",
+      "size": 5158,
+      "copied": true
+    }
+  ]
+}
